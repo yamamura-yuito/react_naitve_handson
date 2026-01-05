@@ -20,7 +20,17 @@
       "package": "com.todoapp"
     },
     "web": {},
-    "scheme": "todoapp"
+    "scheme": "todoapp",
+    "extra": {
+      "eas": {
+        "projectId": "b4937c57-661d-47a5-bd48-72abb7b4a91b"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/b4937c57-661d-47a5-bd48-72abb7b4a91b"
+    }
   }
 }
-
