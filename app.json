@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Todo App",
+    "slug": "reactnative-expo-todo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.todoapp"
+    },
+    "android": {
+      "package": "com.todoapp"
+    },
+    "web": {},
+    "scheme": "todoapp"
+  }
+}
+
