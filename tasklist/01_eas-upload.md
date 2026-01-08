@@ -1,14 +1,18 @@
-# ① EAS Update（OTA配信）手順（Expo / SDK54）
+# ① EAS Update手順（Expo / SDK54）
 
 ## 概要
-Expo アプリの JavaScript/アセット更新を **EAS Update（OTA配信）** で配布する手順です。  
-※ ネイティブ変更（例: 新しいネイティブ依存を追加、権限設定変更など）は OTA では反映できないため、その場合は別途ビルドが必要です（本資料のスコープ外）。
+Expo アプリの JavaScript/アセット更新を **EAS Update** でアップロードする手順です。  
 
 ## 前提（最初に確認）
-- **Expo アカウント**を持っている（`eas login` できる）
-- `eas-cli` を使える
-- **アプリIDがユニーク**になっている
-  - 現状 `app.json` は `ios.bundleIdentifier` / `android.package` が `com.todoapp` なので、そのままだとストア提出で問題になります。必ず自分のドメインに合わせたIDへ変更してください（例: `com.yourcompany.todoapp`）。
+
+- **Expo アカウント**を持っている（`eas login` ができること）
+
+#### Expoアカウント作成手順
+
+1. [https://expo.dev](https://expo.dev) にアクセス
+2. 「Sign up」をクリック
+3. メールアドレスまたは GitHub で登録
+
 
 ## 手順
 ### 1) EAS CLI を入れる
